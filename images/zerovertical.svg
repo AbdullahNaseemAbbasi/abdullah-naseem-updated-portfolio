@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" width="320" height="80">
+  <g transform="translate(8,8)">
+    <path d="M32 0 C14 0 0 14 0 32 C0 50 14 64 32 64 C50 64 64 50 64 32 C64 14 50 0 32 0 Z M32 10 C44 10 54 20 54 32 C54 44 44 54 32 54 C20 54 10 44 10 32 C10 20 20 10 32 10 Z" fill="#1a1a1a"/>
+    <path d="M20 22 Q32 12 44 22 Q44 32 32 36 Q20 40 20 50 Q32 58 44 50" fill="none" stroke="#1a1a1a" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="88" y="52" font-family="Arial, sans-serif" font-weight="800" font-size="30" fill="#1a1a1a" letter-spacing="-1">zerovertical</text>
+</svg>

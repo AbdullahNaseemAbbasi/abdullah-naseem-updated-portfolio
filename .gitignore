@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+bower_components/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor folders
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local env files (keep .env committed, ignore local overrides)
+.env.local
+.env.*.local
+
+# Build output
+dist/
+build/
+.cache/
+
+# Misc
+.tmp/
+*.bak

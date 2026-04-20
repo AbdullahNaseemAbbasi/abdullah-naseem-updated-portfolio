@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdullah Naseem Abbasi — Full Stack Developer</title>
+<meta name="description" content="Abdullah Naseem Abbasi — Full Stack Developer from Karachi, Pakistan. Building scalable, production-ready web applications with React, Next.js, NestJS, Spring Boot, and more.">
+<link rel="icon" type="image/svg+xml" href="images/fav.svg">
+<link rel="alternate icon" href="images/fav.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Cabinet+Grotesk:wght@300;400;500;700;800&family=Geist+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,400;12..96,500;12..96,700;12..96,800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<!-- Font Awesome for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<!-- EmailJS SDK -->
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Animated Background Elements -->
+<canvas id="bg-canvas"></canvas>
+<div class="bg-aurora"></div>
+<div class="orb orb-1"></div>
+<div class="orb orb-2"></div>
+<div class="orb orb-3"></div>
+<div class="geo geo-1"></div>
+<div class="geo geo-2"></div>
+<div class="geo geo-3"></div>
+<div class="scan-line"></div>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-text">Abdullah Naseem Abbasi</div>
+  <div class="loader-sub">Full Stack Developer &amp; Scalable Web Applications Specialist</div>
+  <div class="loader-line"></div>
+</div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#hero" class="nav-logo">
+    <img src="images/fav.svg" alt="Abdullah Naseem Abbasi" class="nav-logo-img" onerror="this.style.display='none'">
+    <span class="nav-logo-text">ABDULLAH.</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#company">Company</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Hire Me</a>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose">✕</button>
+  <a href="#about" onclick="closeMobile()">About</a>
+  <a href="#company" onclick="closeMobile()">Company</a>
+  <a href="#projects" onclick="closeMobile()">Projects</a>
+  <a href="#skills" onclick="closeMobile()">Skills</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+</div>
+
+<!-- ═══════════════════════════════════ HERO ══════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-bg-gradient"></div>
+  <div class="hero-grid"></div>
+  <canvas id="particles"></canvas>
+
+  <div class="hero-inner">
+    <!-- Left -->
+    <div class="hero-content">
+      <div class="hero-badge"><div class="hero-badge-dot"></div> Available for Work</div>
+      <h1 class="hero-name">
+        <span class="first">Abdullah</span>
+        <span class="last neon-text">Naseem Abbasi</span>
+      </h1>
+      <div class="hero-role">
+        <span>Full Stack Developer</span>
+        <span class="hero-role-sep">/</span>
+        <span>3+ Years Experience</span>
+      </div>
+      <p class="hero-desc">
+        Building <strong>scalable web applications</strong> from database to deployment — React, Next.js, NestJS &amp; Spring Boot.
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-blue">See My Work</a>
+        <a href="#contact" class="btn-outline">Get in Touch</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item"><div class="stat-num">3<em>+</em></div><div class="stat-lbl">Years Experience</div></div>
+        <div class="stat-div"></div>
+        <div class="stat-item"><div class="stat-num">12<em>+</em></div><div class="stat-lbl">Technologies</div></div>
+        <div class="stat-div"></div>
+        <div class="stat-item"><div class="stat-num">2<em>+</em></div><div class="stat-lbl">Projects Built</div></div>
+      </div>
+    </div>
+
+    <!-- Right — Photo -->
+    <div class="hero-photo-col">
+      <div class="hero-photo-glow"></div>
+      <div class="hero-photo-scene" id="photoScene">
+        <img src="images/profile.png" alt="Abdullah Naseem Abbasi" class="hero-photo-img" id="heroPhoto">
+        <div class="photo-tint"></div>
+        <div class="photo-vignette"></div>
+        <div class="photo-corner photo-corner-tl"></div>
+        <div class="photo-corner photo-corner-tr"></div>
+        <div class="photo-corner photo-corner-bl"></div>
+        <div class="photo-corner photo-corner-br"></div>
+      </div>
+      <div class="float-tag float-tag-1">Full Stack<span class="tag-val">Developer</span></div>
+      <div class="float-tag float-tag-2">Karachi<span class="tag-val">Pakistan</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="glow-line glow-line-anim"></div>
+
+<!-- ═══════════════════════════════════ ABOUT ════════════════════════════════ -->
+<section id="about">
+  <div class="section-inner">
+    <div class="reveal"><span class="section-eyebrow">About Me</span></div>
+    <h2 class="section-title reveal d1">Who I Am &amp;<br>What I Do</h2>
+    <div class="about-grid">
+      <div class="about-text reveal d2">
+        <p>I'm a <strong>Full Stack Developer</strong> based in Karachi, Pakistan with 3+ years of hands-on experience building production-ready web applications end-to-end — from database schema and backend APIs all the way to polished frontend interfaces.</p>
+        <p>I specialize in <strong>modern full-stack development</strong> using React, Next.js, TypeScript, Node.js, NestJS, Express, Java and Spring Boot — writing clean, maintainable code and delivering scalable solutions that perform under real-world load.</p>
+        <p>Beyond the code, <strong>I help teams ship products</strong> — integrating authentication, payments, real-time features, and containerized deployments on Docker, Vercel, and Railway to turn ideas into reliable digital products.</p>
+        <div class="about-tags">
+          <span class="about-tag">Full Stack</span>
+          <span class="about-tag">React / Next.js</span>
+          <span class="about-tag">Node.js / NestJS</span>
+          <span class="about-tag">Java / Spring Boot</span>
+          <span class="about-tag">PostgreSQL / MongoDB</span>
+          <span class="about-tag">Docker / DevOps</span>
+        </div>
+      </div>
+      <div class="skill-cats reveal d3">
+        <div class="skill-cat">
+          <div class="skill-cat-label">Frontend</div>
+          <div class="skill-cat-items">
+            <span class="skill-pill hi">React</span>
+            <span class="skill-pill hi">Next.js</span>
+            <span class="skill-pill">TypeScript</span>
+            <span class="skill-pill">JavaScript</span>
+            <span class="skill-pill">Tailwind CSS</span>
+          </div>
+        </div>
+        <div class="skill-cat">
+          <div class="skill-cat-label">Backend</div>
+          <div class="skill-cat-items">
+            <span class="skill-pill hi">Node.js</span>
+            <span class="skill-pill hi">NestJS</span>
+            <span class="skill-pill">Express.js</span>
+            <span class="skill-pill">Spring Boot</span>
+            <span class="skill-pill">Java</span>
+            <span class="skill-pill">Python / Django</span>
+            <span class="skill-pill">Ruby on Rails</span>
+          </div>
+        </div>
+        <div class="skill-cat">
+          <div class="skill-cat-label">Database &amp; Cloud</div>
+          <div class="skill-cat-items">
+            <span class="skill-pill hi">PostgreSQL</span>
+            <span class="skill-pill">MongoDB</span>
+            <span class="skill-pill">MySQL</span>
+            <span class="skill-pill">Supabase</span>
+            <span class="skill-pill">Redis</span>
+          </div>
+        </div>
+        <div class="skill-cat">
+          <div class="skill-cat-label">DevOps &amp; Deployment</div>
+          <div class="skill-cat-items">
+            <span class="skill-pill">Docker</span>
+            <span class="skill-pill">Kubernetes</span>
+            <span class="skill-pill">Git / GitHub</span>
+            <span class="skill-pill">Vercel</span>
+            <span class="skill-pill">Railway</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="glow-line glow-line-anim"></div>
+
+<!-- ═══════════════════════════════════ COMPANY ══════════════════════════════ -->
+<section id="company">
+  <div class="section-inner">
+    <div class="reveal"><span class="section-eyebrow">Where I Work</span></div>
+    <h2 class="section-title reveal d1">Zerovertical<br>Labs</h2>
+    <div class="company-hero reveal d2">
+      <div class="company-hero-top">
+        <div>
+          <div class="company-name"><span class="neon-text">Zerovertical</span> Labs</div>
+          <p class="company-tagline">Full Stack Developer · 2022 — Present. Building production-ready web applications, scalable backend APIs, and containerized deployments for clients across industries — turning complex requirements into clean, performant, shippable software.</p>
+        </div>
+        <div class="company-logo-box">
+          <img src="images/zerovertical.svg" alt="Zerovertical Labs"
+            onerror="this.src='images/zerovertical.png'">
+        </div>
+      </div>
+      <div class="company-divider"></div>
+      <div class="company-services">
+        <div class="svc-card reveal d1">
+          <div class="svc-icon"><i class="fa-solid fa-desktop"></i></div>
+          <div class="svc-title">Frontend Engineering</div>
+          <p class="svc-desc">Production-ready web apps with React, Next.js and TypeScript — responsive, accessible and performant by default.</p>
+        </div>
+        <div class="svc-card reveal d2">
+          <div class="svc-icon"><i class="fa-solid fa-gears"></i></div>
+          <div class="svc-title">Backend APIs</div>
+          <p class="svc-desc">Scalable REST APIs with Node.js, NestJS, Express and Spring Boot — authentication, payments and real-time built in.</p>
+        </div>
+        <div class="svc-card reveal d3">
+          <div class="svc-icon"><i class="fa-solid fa-database"></i></div>
+          <div class="svc-title">Database Solutions</div>
+          <p class="svc-desc">Well-modeled, well-indexed databases with PostgreSQL, MongoDB and Supabase — migrations, Prisma, and Redis caching.</p>
+        </div>
+        <div class="svc-card reveal d4">
+          <div class="svc-icon"><i class="fa-solid fa-cloud"></i></div>
+          <div class="svc-title">DevOps &amp; Deployment</div>
+          <p class="svc-desc">Containerized deployments with Docker, Kubernetes, Vercel and Railway — reliable, reproducible and easy to scale.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="glow-line glow-line-anim"></div>
+
+<!-- ═══════════════════════════════════ PROJECTS ═════════════════════════════ -->
+<section id="projects">
+  <div class="section-inner">
+    <div class="reveal"><span class="section-eyebrow">Selected Work</span></div>
+    <h2 class="section-title reveal d1">Projects &amp;<br>Case Studies</h2>
+    <p class="section-sub reveal d2">Real-world full-stack applications delivering measurable results.</p>
+    <div class="projects-grid">
+
+      <!-- Nexora — Featured Wide -->
+      <div class="proj-card wide reveal d1">
+        <div class="proj-thumb proj-thumb-altiga">
+          <div class="altiga-inner">
+            <div class="altiga-logo-wrap">
+              <img src="images/nexora.png" alt="Nexora — AI-Powered SaaS Platform">
+            </div>
+            <div class="altiga-title">Project Management That Actually Works</div>
+            <div class="altiga-url">nexora-web-three.vercel.app</div>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-tags">
+            <span class="proj-tag">Next.js 14</span>
+            <span class="proj-tag">NestJS</span>
+            <span class="proj-tag">PostgreSQL + Prisma</span>
+            <span class="proj-tag">Redis + Socket.io</span>
+            <span class="proj-tag">Stripe Billing</span>
+          </div>
+          <div class="proj-title">Nexora — AI-Powered Multi-Tenant SaaS</div>
+          <p class="proj-desc">A production multi-tenant SaaS platform with AI-powered task generation, real-time Kanban boards, role-based access, and Stripe subscription billing. Built end-to-end with Next.js 14 on the frontend, NestJS on the backend, PostgreSQL + Prisma for data, and Redis + Socket.io for real-time collaboration — everything a modern team needs to plan, track and deliver projects.</p>
+          <div class="proj-links-row">
+            <a href="https://nexora-web-three.vercel.app" target="_blank" class="proj-link">
+              Visit Live Site
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+            </a>
+            <a href="https://github.com/AbdullahNaseemAbbasi/nexora" target="_blank" class="proj-link">
+              View on GitHub
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ShopNow — narrow -->
+      <div class="proj-card narrow reveal d2">
+        <div class="proj-thumb proj-thumb-altiga">
+          <div class="altiga-inner">
+            <div class="altiga-logo-wrap">
+              <img src="images/shopnow.png" alt="ShopNow E-Commerce">
+            </div>
+            <div class="altiga-title">ShopNow</div>
+            <div class="altiga-url">shopnow-frontend-bay.vercel.app</div>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-tags">
+            <span class="proj-tag">Next.js</span>
+            <span class="proj-tag">Spring Boot</span>
+            <span class="proj-tag">PostgreSQL</span>
+          </div>
+          <div class="proj-title">ShopNow — Full-Stack E-Commerce</div>
+          <p class="proj-desc">Full e-commerce platform with JWT auth, product catalog, cart, orders, and an admin dashboard. Java Spring Boot backend, Next.js + Tailwind frontend, PostgreSQL data layer.</p>
+          <div class="proj-links-row">
+            <a href="https://shopnow-frontend-bay.vercel.app" target="_blank" class="proj-link">
+              Visit Live Site
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+            </a>
+            <a href="https://github.com/AbdullahNaseemAbbasi/shopnow-frontend" target="_blank" class="proj-link">
+              View on GitHub
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Full-Stack Architecture Card -->
+      <div class="proj-card half reveal d3">
+        <div class="proj-thumb">
+          <div class="erp-visual">
+            <div class="erp-modules">
+              <div class="erp-mod"><i class="fa-brands fa-react"></i>React &amp; Next.js Frontend</div>
+              <div class="erp-mod"><i class="fa-brands fa-node-js"></i>Node.js &amp; NestJS APIs</div>
+              <div class="erp-mod"><i class="fa-solid fa-leaf"></i>Java &amp; Spring Boot</div>
+              <div class="erp-mod"><i class="fa-solid fa-database"></i>PostgreSQL &amp; MongoDB</div>
+              <div class="erp-mod"><i class="fa-solid fa-bolt"></i>Redis Caching</div>
+              <div class="erp-mod"><i class="fa-solid fa-shield-halved"></i>JWT Authentication</div>
+            </div>
+            <div class="erp-conn-line"></div>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-tags">
+            <span class="proj-tag">Full Stack</span>
+            <span class="proj-tag">Scalable</span>
+            <span class="proj-tag">Production</span>
+          </div>
+          <div class="proj-title">Full-Stack Architecture</div>
+          <p class="proj-desc">Production full-stack architectures I build — from typed REST APIs on Node/NestJS or Spring Boot, to relational + document data layers, Redis caching, secure JWT auth and modern React/Next.js frontends.</p>
+        </div>
+      </div>
+
+      <!-- DevOps Card -->
+      <div class="proj-card half reveal d4">
+        <div class="proj-thumb">
+          <div class="pos-visual">
+            <div class="pos-screen">
+              <div class="pos-bar"><span>Deployment Pipeline</span><strong>LIVE</strong></div>
+
+              <div class="pos-items">
+                <div class="pos-item"><span>Container</span><span>Docker</span></div>
+                <div class="pos-item"><span>Orchestration</span><span>Kubernetes</span></div>
+                <div class="pos-item"><span>Hosting</span><span>Vercel / Railway</span></div>
+              </div>
+
+              <div class="pos-total"><span>Delivery</span><strong>Continuous</strong></div>
+            </div>
+
+            <div class="pos-branches">
+              <div class="pos-branch"><i class="fa-solid fa-code"></i> Clean Code</div>
+              <div class="pos-branch"><i class="fa-solid fa-shield-halved"></i> Secure APIs</div>
+              <div class="pos-branch"><i class="fa-solid fa-bolt"></i> High Performance</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="proj-body">
+          <div class="proj-tags">
+            <span class="proj-tag">Docker</span>
+            <span class="proj-tag">Kubernetes</span>
+            <span class="proj-tag">CI / CD</span>
+          </div>
+          <div class="proj-title">DevOps &amp; Deployment</div>
+          <p class="proj-desc">Containerized deployments with Docker and Kubernetes, and zero-downtime rollouts on Vercel and Railway — reliable, reproducible, and ready to scale.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="glow-line glow-line-anim"></div>
+
+<!-- ═══════════════════════════════════ SKILLS ═══════════════════════════════ -->
+<section id="skills">
+  <div class="section-inner">
+    <div class="reveal"><span class="section-eyebrow">Expertise</span></div>
+    <h2 class="section-title reveal d1">Technical<br>Proficiency</h2>
+
+    <div class="skills-grid">
+
+      <div class="bars reveal d2">
+
+        <div class="bar-item">
+          <div class="bar-head"><span class="bar-name">React &amp; Next.js</span><span class="bar-pct">92%</span>
+          </div>
+          <div class="bar-track">
+            <div class="bar-fill" data-w="92"></div>
+          </div>
+        </div>
+
+        <div class="bar-item">
+          <div class="bar-head"><span class="bar-name">Node.js, NestJS &amp; Express</span><span
+              class="bar-pct">90%</span></div>
+          <div class="bar-track">
+            <div class="bar-fill" data-w="90"></div>
+          </div>
+        </div>
+
+        <div class="bar-item">
+          <div class="bar-head"><span class="bar-name">Java &amp; Spring Boot</span><span class="bar-pct">85%</span>
+          </div>
+          <div class="bar-track">
+            <div class="bar-fill" data-w="85"></div>
+          </div>
+        </div>
+
+        <div class="bar-item">
+          <div class="bar-head"><span class="bar-name">PostgreSQL, MongoDB &amp; Supabase</span><span class="bar-pct">88%</span>
+          </div>
+          <div class="bar-track">
+            <div class="bar-fill" data-w="88"></div>
+          </div>
+        </div>
+
+        <div class="bar-item">
+          <div class="bar-head"><span class="bar-name">TypeScript &amp; Clean Architecture</span><span class="bar-pct">86%</span>
+          </div>
+          <div class="bar-track">
+            <div class="bar-fill" data-w="86"></div>
+          </div>
+        </div>
+
+        <div class="bar-item">
+          <div class="bar-head"><span class="bar-name">Docker, Vercel &amp; Railway</span><span
+              class="bar-pct">80%</span></div>
+          <div class="bar-track">
+            <div class="bar-fill" data-w="80"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="skill-orb-grid reveal d3">
+
+        <div class="sorb">
+          <div class="sorb-icon"><i class="fa-brands fa-react"></i></div>
+          <div class="sorb-name">React</div>
+        </div>
+        <div class="sorb">
+          <div class="sorb-icon"><i class="fa-brands fa-node-js"></i></div>
+          <div class="sorb-name">Node.js</div>
+        </div>
+        <div class="sorb">
+          <div class="sorb-icon"><i class="fa-solid fa-leaf"></i></div>
+          <div class="sorb-name">Spring Boot</div>
+        </div>
+        <div class="sorb">
+          <div class="sorb-icon"><i class="fa-brands fa-java"></i></div>
+          <div class="sorb-name">Java</div>
+        </div>
+
+        <div class="sorb">
+          <div class="sorb-icon"><i class="fa-solid fa-database"></i></div>
+          <div class="sorb-name">PostgreSQL</div>
+        </div>
+        <div class="sorb">
+          <div class="sorb-icon"><i class="fa-brands fa-docker"></i></div>
+          <div class="sorb-name">Docker</div>
+        </div>
+        <div class="sorb">
+          <div class="sorb-icon"><i class="fa-solid fa-cloud"></i></div>
+          <div class="sorb-name">Deployment</div>
+        </div>
+        <div class="sorb">
+          <div class="sorb-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <div class="sorb-name">JWT Auth</div>
+        </div>
+
+        <div class="sorb">
+          <div class="sorb-icon"><i class="fa-solid fa-code"></i></div>
+          <div class="sorb-name">TypeScript</div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="glow-line glow-line-anim"></div>
+
+<!-- ═══════════════════════════════════ CONTACT ══════════════════════════════ -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="reveal"><span class="section-eyebrow">Let's Connect</span></div>
+    <h2 class="section-title reveal d1">Start a<br>Conversation</h2>
+    <div class="contact-grid">
+      <div class="reveal d2">
+        <p class="contact-intro">Whether you need a full-stack web application, a scalable backend API, a modern React/Next.js frontend, or want to discuss a project idea — I'm here to help. Let's turn your concept into a production-ready digital product.</p>
+        <div class="contact-links">
+          <a href="mailto:abdullahnaseem1386@gmail.com" class="c-link">
+            <div class="c-link-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div><div class="c-link-label">Email</div><div class="c-link-val">abdullahnaseem1386@gmail.com</div></div>
+          </a>
+          <a href="#" class="c-link">
+            <div class="c-link-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div><div class="c-link-label">Location</div><div class="c-link-val">Karachi, Pakistan</div></div>
+          </a>
+          <a href="https://nexora-web-three.vercel.app" target="_blank" class="c-link">
+            <div class="c-link-icon"><i class="fa-solid fa-globe"></i></div>
+            <div><div class="c-link-label">Live Project</div><div class="c-link-val">nexora-web-three.vercel.app</div></div>
+          </a>
+        </div>
+
+        <!-- Social Links -->
+        <div class="social-links">
+          <a href="https://github.com/AbdullahNaseemAbbasi" target="_blank" class="social-link github">
+            <i class="fa-brands fa-github"></i> GitHub
+          </a>
+          <a href="https://www.linkedin.com/in/abdullah-naseem-abbasi-624a082b2" target="_blank" class="social-link linkedin">
+            <i class="fa-brands fa-linkedin"></i> LinkedIn
+          </a>
+          <a href="mailto:abdullahnaseem1386@gmail.com" class="social-link instagram">
+            <i class="fa-solid fa-envelope"></i> Email
+          </a>
+        </div>
+      </div>
+      <div class="reveal d3">
+        <form class="c-form" id="contactForm" onsubmit="handleSubmit(event)">
+          <div class="f-row">
+            <div class="f-group"><label class="f-label" for="firstName">First Name</label><input type="text" id="firstName" name="firstName" class="f-input" placeholder="First name" required></div>
+            <div class="f-group"><label class="f-label" for="lastName">Last Name</label><input type="text" id="lastName" name="lastName" class="f-input" placeholder="Last name"></div>
+          </div>
+          <div class="f-group"><label class="f-label" for="email">Email</label><input type="email" id="email" name="email" class="f-input" placeholder="email@company.com" required></div>
+          <div class="f-group">
+            <label class="f-label" for="service">What do you need?</label>
+            <select class="f-select f-input" id="service" name="service">
+              <option value="">Select a service...</option>
+              <option>Full-Stack Web Application</option>
+              <option>React / Next.js Frontend</option>
+              <option>Node.js / NestJS Backend API</option>
+              <option>Java / Spring Boot Backend</option>
+              <option>Database Design &amp; Integration</option>
+              <option>Authentication &amp; Payments</option>
+              <option>Docker / Deployment Setup</option>
+              <option>Web App Performance Audit</option>
+              <option>Technical Consultation</option>
+            </select>
+          </div>
+          <div class="f-group"><label class="f-label" for="message">Message</label><textarea class="f-textarea" id="message" name="message" placeholder="Tell me about your project..." required></textarea></div>
+          <button class="f-btn" type="submit">Send Message →</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="f-logo">Abdullah Naseem Abbasi</div>
+  <div class="f-copy">© 2026 Abdullah Naseem Abbasi · All rights reserved</div>
+  <div class="f-socials">
+    <a href="mailto:abdullahnaseem1386@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+    <a href="https://github.com/AbdullahNaseemAbbasi" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+    <a href="https://www.linkedin.com/in/abdullah-naseem-abbasi-624a082b2" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+    <a href="https://nexora-web-three.vercel.app" target="_blank" title="Nexora Live"><i class="fa-solid fa-globe"></i></a>
+    <a href="https://shopnow-frontend-bay.vercel.app" target="_blank" title="ShopNow Live"><i class="fa-solid fa-cart-shopping"></i></a>
+  </div>
+</footer>
+</body>
+<script src="script.js"></script>
+</html>
